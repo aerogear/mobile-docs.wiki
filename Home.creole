@@ -1,3 +1,5 @@
+Please use as a wiki, ie, edit directly, without forking/PRs
+
 A collection point for mobile-docs links and primitives:
 
 * [[Video]]
