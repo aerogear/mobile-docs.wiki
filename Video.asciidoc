@@ -1,0 +1,9 @@
+|===
+|Link| Description
+
+| Part 1: https://www.youtube.com/watch?v=iBVFq0X4ELw
+ 
+Part2: https://www.youtube.com/watch?v=jFtPGhhEQoU
+|Ansible Service Broker on Openshift
+
+|===
