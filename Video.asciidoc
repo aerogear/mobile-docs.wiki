@@ -6,4 +6,8 @@
 Part2: https://www.youtube.com/watch?v=jFtPGhhEQoU
 |Ansible Service Broker on Openshift
 
+| https://www.youtube.com/watch?v=jSCdw5Lpy6Y
+| Installing Mobile Core on Minishift
+
+
 |===
