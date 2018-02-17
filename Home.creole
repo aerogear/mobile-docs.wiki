@@ -7,3 +7,4 @@ A collection point for mobile-docs links and primitives:
 * [[Blogs]]
 * [[Phrases]]
 * [[Search]]
+* [[Outline]]
