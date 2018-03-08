@@ -1,5 +1,7 @@
 Please use as a wiki, ie, edit directly, without forking/PRs
 
+Note: This wiki is best viewed with https://userstyles.org/styles/108591/github-wide
+
 A collection point for mobile-docs links and primitives:
 
 * [[Video]]
