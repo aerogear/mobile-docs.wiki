@@ -1,0 +1,20 @@
+{| 
+|-
+  ! Initial search
+  ! First visit and evaluation
+  ! Decision
+  ! Install Backend
+  ! Install Mobile SDK
+  ! Install AeroGear libs
+  ! Step X
+  ! End result
+|-
+  | Steve goes to google for "openshift mobile application" and finds AeroGear
+  | Steve visits the website and reads through the content
+  | Steve decides AeroGear is up to the job, and wants to use it to send notifications to mobile devices from his OpenShift app. Steve proceeds to follow the Push quickstart guide."
+  | Steve starts up the AeroGear service container
+  | Steve needs to choose which mobile platforms to target and needs to install the SDK to get going
+  | 
+  | 
+  | Steve has built his first mobile app that connects to his OpenShift backend.
+|}
