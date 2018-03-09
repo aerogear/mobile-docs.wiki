@@ -1,4 +1,8 @@
-Steve has worked with Openshift before or may still be working in that space. He wants to understand how to add a mobile perspective to applications running inside Openshift. He may not have a vast amount of mobile app development experience but wants a mobile perspective without having to become a fully fledged Mobile Application Developer.
+Steve has worked with Openshift before or may still be working in that space. 
+
+He may not have a vast amount of mobile app development experience but wants a mobile perspective without having to become a fully fledged Mobile Application Developer.
+
+He wants to understand how to add a mobile perspective to applications running inside Openshift. 
 
 | Step                       | Goals and Actions                                                                                                                                                               | Feelings                                                                       | Notes                                                                                                                                                                                                                                                                                                                |
 |----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
