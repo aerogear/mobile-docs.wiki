@@ -22,7 +22,9 @@ I want to <br>
 [[Explore resources]]
 
 </p>
-# Browse Docs
+<details> 
+
+<summary>Browse Docs</summary>
 
 ## Setup
 
@@ -33,5 +35,5 @@ I want to <br>
 ## Tutorials
 
 ## Reference
-
+</details>
 
