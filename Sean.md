@@ -11,6 +11,6 @@ Wants to make use of one of the Mobile Services (Push, Sync, etc)
 | First visit and evaluation | Steve visits the website and reads through the content | 3 | "Is this doing what I need?" |
 | Decision | Steve decides AeroGear is up to the job, and wants to use it to connect the business' notifications to his mobile app. Steve proceeds to follow the Push quickstart guide. | 4 | Everything in the backend is new, and right now it involves even more learning, because you need to also install OpenShift yourself, as the service catalog is not yet available on hosted openshift. |
 | Install Backend |  | 5 |  |
-| Install AeroGear Mobile SDK | Steve needs to choose which mobile platforms to target and needs to install the SDK to get going | 2 | "I want Android and IOS eventually, and I already have my IOS and Android toolchains set up from earlier mobile app projects. Is the AeroGear SDK able to use the existing SDK's I already have? If I later want to use something else, will it uninstall cleanly? |
+| Install AeroGear Mobile SDK | Steve already has his mobile toolchain set up for both Android and iOS, needs to install the AeroGear libraries | 2 | "I already have my IOS and Android toolchains set up from earlier mobile app projects. Is the AeroGear SDK able to use the existing SDK's I already have? If I later want to use something else, will it uninstall cleanly? |
 | Step X |  | 1 |  |
 | End Result | Steve has built a mobile app that connects to his OpenShift backend. He still needs to use the AeroGear Service API to hook his business data to it. | 5 |  |
