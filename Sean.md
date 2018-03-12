@@ -4,6 +4,8 @@ Has no OpenShift experience
 
 Wants to make use of one of the Mobile Services (Push, Sync, etc)
 
+Sean works in mobile application development. He has noticed that AeroGear offers Mobile Services. He is interested in seeing what one of these Mobile Services has to offer and how easy it is to integrate into one of his existing mobile applications.
+
 | Step | Goals and Actions | Feelings ( 1-5) | Notes |
 |------|-------------------|----------|-------|
 | Starting point | Needs to connect the mobile application to the company's business logic, enabling notifications for incoming tickets to the people in the field. | Frustration: 1=:( 5=:) | Frustrated that he has to learn so much about the whole backend infrastructure (and currently about OpenShift too, until the AeroGear Service Catalog is available in the hosted openshift service) |
