@@ -1,10 +1,10 @@
-Sean Has experience in mobile application development
+Martin has experience in mobile application development
 
 Has no OpenShift experience
 
 Wants to make use of one of the Mobile Services (Push, Sync, etc)
 
-Sean works in mobile application development. He has noticed that AeroGear offers Mobile Services. He is interested in seeing what one of these Mobile Services has to offer and how easy it is to integrate into one of his existing mobile applications.
+Martin works in mobile application development. He has noticed that AeroGear offers Mobile Services. He is interested in seeing what one of these Mobile Services has to offer and how easy it is to integrate into one of his existing mobile applications.
 
 | Step | Goals and Actions | Feelings ( 1-5) | Notes |
 |------|-------------------|----------|-------|
