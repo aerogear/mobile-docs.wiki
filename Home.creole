@@ -12,6 +12,6 @@ A collection point for mobile-docs links and primitives:
 * [[Outline]]
 = Journey Maps
 * [[Steve]] 
-* [[Sean]]
+* [[Martin]]
 * [[jMap]]
 * [[Lifecycle]]
