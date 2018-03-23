@@ -10,6 +10,7 @@ A collection point for mobile-docs links and primitives:
 * [[Phrases]]
 * [[Search]]
 * [[Outline]]
+* [[Content Plan]]
 = Journey Maps
 * [[Steve]] 
 * [[Martin]]
