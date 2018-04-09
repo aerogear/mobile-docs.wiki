@@ -4,4 +4,7 @@
 * [[provision]]
 * [[upgrade]]
 * [[update]]
+* [[mobile-core]]
+* [[connector]
+* [[client app]]
 
