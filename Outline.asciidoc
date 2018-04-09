@@ -3,13 +3,13 @@
 
 = Getting Started
 == Overview of AeroGear Mobile Services
+
 == Terminology
 == Architecture
 == Installing AeroGear Mobile Services
+* minishift only for community release
 == Debugging AeroGear Mobile Services
-== Using an AeroGear Mobile Service {Tutorial}
-=== Create Auth Service
-=== Create Cordova App
+== Using an AeroGear Mobile Service Showcase Apps
 === Monitor Service and App
 
 //for testing only
@@ -24,13 +24,11 @@
 === Allowing OpenShift users access to Grafana dashboards
 == Creating custom metrics using AeroGear SDKs
 == Integrating {service-name} with other mobile services
-== Troubleshooting {service-name}
 == Upgrading {service-name}
 == {service-name} reference
 
 = Using the Auth Mobile Service
 :service-name: Auth
-= Using the {service-name}
 == Overview of {service-name}
 === {version-no} Release Notes
 == Setting up {service-name}
@@ -38,7 +36,7 @@
 == Adding authentication to your mobile apps using AeroGear SDKs
 == Integrating {service-name} with other mobile services
 == Administering {service-name}
-== Troubleshooting {service-name}
+== Monitoring and Troubleshooting {service-name}
 == Upgrading {service-name}
 === {version-no} Release Notes
 == {service-name} reference
@@ -49,9 +47,10 @@
 === {version-no} Release Notes
 == Setting up {service-name}
 == Configuring {service-name}
+=== Setting up Apple Network
+=== Setting up Firebase Network
 == Developing {service-name} apps using AeroGear SDKs
 == Integrating {service-name} with other mobile services
-== Troubleshooting {service-name}
 == Upgrading {service-name}
 === {version-no} Release Notes
 == {service-name} reference
@@ -64,10 +63,20 @@
 == Configuring {service-name}
 == Developing {service-name} apps using AeroGear SDKs
 == Integrating {service-name} with other mobile services
-== Troubleshooting {service-name}
 == Upgrading {service-name}
 === {version-no} Release Notes
 == {service-name} reference
+
+:service-name: Custom Service
+= Using a {service-name}
+== Overview of {service-name}
+== Setting up {service-name}
+== Configuring {service-name}
+== Integrating {service-name} with other mobile services
+== Upgrading {service-name}
+=== {version-no} Release Notes
+== {service-name} reference
+
 
 :sdk-name: iOS SDK
 = Using the AeroGear {sdk-name}
