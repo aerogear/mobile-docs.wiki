@@ -55,16 +55,14 @@
 === {version-no} Release Notes
 == {service-name} reference
 
-:service-name: Sync Service
+:service-name: Security Check Service
 = Using the {service-name}
 == Overview of {service-name}
 === {version-no} Release Notes
 == Setting up {service-name}
 == Configuring {service-name}
-== Developing {service-name} apps using AeroGear SDKs
-== Integrating {service-name} with other mobile services
+== Running the {service-name} on apps and monitoring results
 == Upgrading {service-name}
-=== {version-no} Release Notes
 == {service-name} reference
 
 :service-name: Custom Service
