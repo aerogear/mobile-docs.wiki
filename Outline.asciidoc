@@ -13,7 +13,7 @@
 === Monitor Service and App
 
 //for testing only
-:version-no: 0.0.1
+:version-no: 1.0.0
 
 :service-name: Metrics Service
 = Using the {service-name}
@@ -21,11 +21,11 @@
 === {version-no} Release Notes
 == Setting up {service-name}
 == Configuring {service-name}
-== Developing {service-name} apps using AeroGear SDKs
+=== Allowing OpenShift users access to Grafana dashboards
+== Creating custom metrics using AeroGear SDKs
 == Integrating {service-name} with other mobile services
 == Troubleshooting {service-name}
 == Upgrading {service-name}
-=== {version-no} Release Notes
 == {service-name} reference
 
 = Using the Auth Mobile Service
@@ -35,8 +35,9 @@
 === {version-no} Release Notes
 == Setting up {service-name}
 == Configuring {service-name}
-== Developing {service-name} apps using AeroGear SDKs
+== Adding authentication to your mobile apps using AeroGear SDKs
 == Integrating {service-name} with other mobile services
+== Administering {service-name}
 == Troubleshooting {service-name}
 == Upgrading {service-name}
 === {version-no} Release Notes
