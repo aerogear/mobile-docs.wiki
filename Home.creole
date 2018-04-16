@@ -8,6 +8,7 @@ A collection point for mobile-docs links and primitives:
 * [[Audio]]
 * [[Blogs]]
 * [[Phrases]]
+* [[minishift]]
 * [[Search]]
 * [[Outline]]
 * [[Content Plan]]
