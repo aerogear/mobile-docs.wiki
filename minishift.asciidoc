@@ -1,0 +1,7 @@
+= minishift notes
+
+Automatically gives you the corresponding oc binary, for example:
+
+----
+~/.minishift/cache/oc/v3.9.0/linux/oc
+----
