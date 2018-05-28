@@ -1,0 +1,8 @@
+= Generic 
+
+Provisioning 
+
+= Push
+
+# [[Obtain Firebase credentials and configuration files]]
+# [[Obtain Apple Push Network credentials and configuration files]]
