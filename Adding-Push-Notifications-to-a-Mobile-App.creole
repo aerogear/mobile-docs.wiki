@@ -1,1 +1,1 @@
-# [[Provisioning Services|Provisioning the Push Service]]
+# [[Provisioning the Push Service|Provisioning Services]]
