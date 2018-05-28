@@ -1,0 +1,30 @@
+= Push 
+== Android
+
+Download to <loc>
+
+Import push package
+
+== iOS
+
+Download to <loc>
+
+cocoapods thingy?
+
+== Cordova
+
+Download to <loc>
+
+npm commmand
+
+== Xamarin
+
+Download to <loc>
+
+nuget thingy
+
+== Android
+
+Download to <loc>
+
+Import push package
