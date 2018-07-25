@@ -1,0 +1,6 @@
+= Links to external sites
+All links to external sites should open in a new tab, using the following syntax (without ticks):
+
+----
+`link:https://www.openshift.org/[OpenShift, window="_blank"]`
+----
