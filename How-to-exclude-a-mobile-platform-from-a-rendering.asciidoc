@@ -31,3 +31,9 @@ Depending on the platform, set the redirect as described in either the Android o
 ====
 +
 . Log into the OpenShift console and navigate to the Project Overview.
+
+When you want to render that, presenting only cordova, use the following syntax:
+
+----
+include::_partials/keycloak/6_configuring-the-service.adoc[leveloffset=+1,tags=!excludeDownstream]
+----
