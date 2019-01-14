@@ -35,5 +35,5 @@ Depending on the platform, set the redirect as described in either the Android o
 When you want to render that, presenting only cordova, use the following syntax:
 
 ----
-include::_partials/keycloak/6_configuring-the-service.adoc[leveloffset=+1,tags=!excludeDownstream]
+include::https://github/upstream-repo/keycloak/6_configuring-the-service.adoc[leveloffset=+1,tags=!excludeDownstream]
 ----
