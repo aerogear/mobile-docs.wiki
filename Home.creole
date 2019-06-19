@@ -6,6 +6,7 @@ When contributing to mobile-docs, please use the [[Style Guide]]
 
 A collection point for mobile-docs links and primitives:
 
+* [[Data Sync]]
 * [[Video]]
 * [[Audio]]
 * [[Blogs]]
